@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "angrybats",
+  "version": "${version}",
+  "name": "AngryBats",
+  "description": "Sleeping bats attack players who come too close",
+  "authors": ["MX1D"],
+  "contact": {
+    "homepage": "https://mx1d.net"
+  },
+  "environment": "*",
+  "mixins": ["angrybats.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4.1",
+    "java": ">=25"
+  }
+}
